@@ -1,0 +1,77 @@
+/* General Styles */
+body {
+  font-family: "Urbanist", sans-serif;
+}
+
+/* Navbar Styles */
+.navbar {
+  height: inherit;
+}
+
+.navbar-brand img {
+  width: 120px;
+  height: 65px;
+}
+
+.navbar-brand {
+  margin-right: 120px;
+}
+
+/* Sign-in Button Styles */
+.signin_btn {
+  font-weight: 600;
+  padding: 10px 20px;
+  background-color: #003399;
+  border-radius: 50px;
+  color: #ffffff;
+}
+
+.signin_btn:hover {
+  background-color: #002266;
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* Cart Button Styles */
+.btn-cart {
+  padding: 0.5rem 0.75rem;
+  color: #003399;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-cart i {
+  font-size: 1.2rem;
+}
+
+/* Active Nav Link Style */
+.nav-link.active {
+  border-bottom: 2px solid #003399;
+  padding-bottom: 2px;
+}
+
+/* Dropdown Styles */
+.dropdown:hover > .dropdown-menu {
+  display: block;
+}
+
+.dropdown-item {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.dropdown > .dropdown-toggle:active {
+  pointer-events: none;
+}
+
+/* Navbar Link Styles */
+.navbar-nav .nav-link,
+.navbar-brand {
+  color: #000000 !important;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #003399 !important;
+}
